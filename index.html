@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SQL Course Roadmap & Progress Tracker</title>
+    <!-- Inter Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Apply the saved theme before the page is drawn -->
+    <script>
+        try {
+            if (localStorage.getItem('sql_roadmap_theme_v1') === 'light') document.documentElement.classList.remove('dark');
+        } catch (e) { /* storage unavailable: stay dark */ }
+    </script>
+    <!-- Tailwind CSS v3, compiled: only the classes used in this page -->
+    <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Inter,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width:640px){.container{max-width:640px}}@media (min-width:768px){.container{max-width:768px}}@media (min-width:1024px){.container{max-width:1024px}}@media (min-width:1280px){.container{max-width:1280px}}@media (min-width:1536px){.container{max-width:1536px}}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0}.-top-7{top:-1.75rem}.bottom-3{bottom:.75rem}.bottom-5{bottom:1.25rem}.left-1\/2{left:50%}.left-3\.5{left:.875rem}.right-2\.5{right:.625rem}.top-0{top:0}.top-1\/2{top:50%}.z-20{z-index:20}.z-30{z-index:30}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.my-2{margin-top:.5rem;margin-bottom:.5rem}.mb-1{margin-bottom:.25rem}.mb-1\.5{margin-bottom:.375rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-1\.5{margin-top:.375rem}.mt-2{margin-top:.5rem}.mt-2\.5{margin-top:.625rem}.mt-3{margin-top:.75rem}.line-clamp-2{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-11{height:2.75rem}.h-12{height:3rem}.h-16{height:4rem}.h-2{height:.5rem}.h-3{height:.75rem}.h-3\.5{height:.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-9{height:2.25rem}.h-full{height:100%}.min-h-screen{min-height:100vh}.w-11{width:2.75rem}.w-12{width:3rem}.w-3{width:.75rem}.w-3\.5{width:.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-9{width:2.25rem}.w-full{width:100%}.min-w-0{min-width:0}.max-w-6xl{max-width:72rem}.max-w-\[90vw\]{max-width:90vw}.max-w-full{max-width:100%}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%}.-translate-x-1\/2,.-translate-y-1\/2{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-1\/2{--tw-translate-y:-50%}.-rotate-90{--tw-rotate:-90deg}.-rotate-90,.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.resize-y{resize:vertical}.appearance-none{-webkit-appearance:none;-moz-appearance:none;appearance:none}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-y-2{row-gap:.5rem}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-6>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem*var(--tw-space-y-reverse))}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-slate-100>:not([hidden])~:not([hidden]){--tw-divide-opacity:1;border-color:rgb(241 245 249/var(--tw-divide-opacity,1))}.self-start{align-self:flex-start}.overflow-hidden,.truncate{overflow:hidden}.truncate{text-overflow:ellipsis}.truncate,.whitespace-nowrap{white-space:nowrap}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-amber-500{--tw-border-opacity:1;border-color:rgb(245 158 11/var(--tw-border-opacity,1))}.border-amber-500\/20{border-color:rgba(245,158,11,.2)}.border-amber-500\/50{border-color:rgba(245,158,11,.5)}.border-amber-500\/60{border-color:rgba(245,158,11,.6)}.border-blue-500\/20{border-color:rgba(59,130,246,.2)}.border-emerald-500{--tw-border-opacity:1;border-color:rgb(16 185 129/var(--tw-border-opacity,1))}.border-emerald-500\/20{border-color:rgba(16,185,129,.2)}.border-emerald-500\/50{border-color:rgba(16,185,129,.5)}.border-emerald-500\/60{border-color:rgba(16,185,129,.6)}.border-purple-500{--tw-border-opacity:1;border-color:rgb(168 85 247/var(--tw-border-opacity,1))}.border-purple-500\/20{border-color:rgba(168,85,247,.2)}.border-purple-500\/50{border-color:rgba(168,85,247,.5)}.border-purple-500\/60{border-color:rgba(168,85,247,.6)}.border-red-500\/15{border-color:rgba(239,68,68,.15)}.border-red-500\/20{border-color:rgba(239,68,68,.2)}.border-rose-500{--tw-border-opacity:1;border-color:rgb(244 63 94/var(--tw-border-opacity,1))}.border-rose-500\/20{border-color:rgba(244,63,94,.2)}.border-rose-500\/50{border-color:rgba(244,63,94,.5)}.border-rose-500\/60{border-color:rgba(244,63,94,.6)}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249/var(--tw-border-opacity,1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240/var(--tw-border-opacity,1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225/var(--tw-border-opacity,1))}.border-transparent{border-color:transparent}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11/var(--tw-bg-opacity,1))}.bg-amber-500\/10{background-color:rgba(245,158,11,.1)}.bg-blue-500\/10{background-color:rgba(59,130,246,.1)}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129/var(--tw-bg-opacity,1))}.bg-emerald-500\/10{background-color:rgba(16,185,129,.1)}.bg-purple-500{--tw-bg-opacity:1;background-color:rgb(168 85 247/var(--tw-bg-opacity,1))}.bg-purple-500\/10{background-color:rgba(168,85,247,.1)}.bg-red-500\/10{background-color:rgba(239,68,68,.1)}.bg-rose-500{--tw-bg-opacity:1;background-color:rgb(244 63 94/var(--tw-bg-opacity,1))}.bg-rose-500\/10{background-color:rgba(244,63,94,.1)}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72/var(--tw-bg-opacity,1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.bg-slate-50\/50{background-color:rgba(248,250,252,.5)}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.bg-slate-950\/60{background-color:rgba(10,15,28,.6)}.bg-transparent{background-color:transparent}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-white\/80{background-color:hsla(0,0%,100%,.8)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right,var(--tw-gradient-stops))}.from-emerald-500{--tw-gradient-from:#10b981 var(--tw-gradient-from-position);--tw-gradient-to:rgba(16,185,129,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.via-amber-500{--tw-gradient-to:rgba(245,158,11,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),#f59e0b var(--tw-gradient-via-position),var(--tw-gradient-to)}.to-purple-500{--tw-gradient-to:#a855f7 var(--tw-gradient-to-position)}.p-1{padding:.25rem}.p-2{padding:.5rem}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-16{padding-top:4rem;padding-bottom:4rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3\.5{padding-top:.875rem;padding-bottom:.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-12{padding-bottom:3rem}.pl-10{padding-left:2.5rem}.pr-9{padding-right:2.25rem}.pt-2{padding-top:.5rem}.pt-3{padding-top:.75rem}.text-left{text-align:left}.text-center{text-align:center}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.tabular-nums{--tw-numeric-spacing:tabular-nums;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-.025em}.tracking-wider{letter-spacing:.05em}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6/var(--tw-text-opacity,1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9/var(--tw-text-opacity,1))}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235/var(--tw-text-opacity,1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105/var(--tw-text-opacity,1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87/var(--tw-text-opacity,1))}.text-purple-600{--tw-text-opacity:1;color:rgb(147 51 234/var(--tw-text-opacity,1))}.text-purple-700{--tw-text-opacity:1;color:rgb(126 34 206/var(--tw-text-opacity,1))}.text-red-600{--tw-text-opacity:1;color:rgb(220 38 38/var(--tw-text-opacity,1))}.text-rose-500{--tw-text-opacity:1;color:rgb(244 63 94/var(--tw-text-opacity,1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72/var(--tw-text-opacity,1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60/var(--tw-text-opacity,1))}.text-slate-100{--tw-text-opacity:1;color:rgb(241 245 249/var(--tw-text-opacity,1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59/var(--tw-text-opacity,1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.line-through{text-decoration-line:line-through}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.placeholder-slate-400::-moz-placeholder{--tw-placeholder-opacity:1;color:rgb(148 163 184/var(--tw-placeholder-opacity,1))}.placeholder-slate-400::placeholder{--tw-placeholder-opacity:1;color:rgb(148 163 184/var(--tw-placeholder-opacity,1))}.opacity-0{opacity:0}.opacity-20{opacity:.2}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color)}.shadow-2xl,.shadow-lg{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.ring{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color)}.ring,.ring-4{box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.ring-4{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color)}.ring-blue-500\/50{--tw-ring-color:rgba(59,130,246,.5)}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px)}.backdrop-blur-md,.backdrop-blur-sm{-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-200{transition-duration:.2s}.duration-300{transition-duration:.3s}.duration-500{transition-duration:.5s}.selection\:bg-blue-500 ::-moz-selection{--tw-bg-opacity:1;background-color:rgb(59 130 246/var(--tw-bg-opacity,1))}.selection\:bg-blue-500 ::selection{--tw-bg-opacity:1;background-color:rgb(59 130 246/var(--tw-bg-opacity,1))}.selection\:text-white ::-moz-selection{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.selection\:text-white ::selection{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.selection\:bg-blue-500::-moz-selection{--tw-bg-opacity:1;background-color:rgb(59 130 246/var(--tw-bg-opacity,1))}.selection\:bg-blue-500::selection{--tw-bg-opacity:1;background-color:rgb(59 130 246/var(--tw-bg-opacity,1))}.selection\:text-white::-moz-selection{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.selection\:text-white::selection{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.checked\:border-amber-500:checked{--tw-border-opacity:1;border-color:rgb(245 158 11/var(--tw-border-opacity,1))}.checked\:border-emerald-500:checked{--tw-border-opacity:1;border-color:rgb(16 185 129/var(--tw-border-opacity,1))}.checked\:border-purple-500:checked{--tw-border-opacity:1;border-color:rgb(168 85 247/var(--tw-border-opacity,1))}.checked\:border-rose-500:checked{--tw-border-opacity:1;border-color:rgb(244 63 94/var(--tw-border-opacity,1))}.checked\:bg-amber-500:checked{--tw-bg-opacity:1;background-color:rgb(245 158 11/var(--tw-bg-opacity,1))}.checked\:bg-emerald-500:checked{--tw-bg-opacity:1;background-color:rgb(16 185 129/var(--tw-bg-opacity,1))}.checked\:bg-purple-500:checked{--tw-bg-opacity:1;background-color:rgb(168 85 247/var(--tw-bg-opacity,1))}.checked\:bg-rose-500:checked{--tw-bg-opacity:1;background-color:rgb(244 63 94/var(--tw-bg-opacity,1))}.hover\:scale-110:hover{--tw-scale-x:1.1;--tw-scale-y:1.1;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:bg-amber-500\/5:hover{background-color:rgba(245,158,11,.05)}.hover\:bg-blue-500\/20:hover{background-color:rgba(59,130,246,.2)}.hover\:bg-emerald-500\/5:hover{background-color:rgba(16,185,129,.05)}.hover\:bg-purple-500\/5:hover{background-color:rgba(168,85,247,.05)}.hover\:bg-red-500\/20:hover{background-color:rgba(239,68,68,.2)}.hover\:bg-rose-50:hover{--tw-bg-opacity:1;background-color:rgb(255 241 242/var(--tw-bg-opacity,1))}.hover\:bg-rose-500\/5:hover{background-color:rgba(244,63,94,.05)}.hover\:bg-rose-700:hover{--tw-bg-opacity:1;background-color:rgb(190 18 60/var(--tw-bg-opacity,1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240/var(--tw-bg-opacity,1))}.hover\:bg-slate-50\/80:hover{background-color:rgba(248,250,252,.8)}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85/var(--tw-bg-opacity,1))}.hover\:text-rose-600:hover{--tw-text-opacity:1;color:rgb(225 29 72/var(--tw-text-opacity,1))}.hover\:text-slate-600:hover{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.hover\:text-slate-700:hover{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.hover\:text-slate-900:hover{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.focus\:border-blue-500:focus{--tw-border-opacity:1;border-color:rgb(59 130 246/var(--tw-border-opacity,1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus\:ring-amber-500\/40:focus{--tw-ring-color:rgba(245,158,11,.4)}.focus\:ring-blue-500\/40:focus{--tw-ring-color:rgba(59,130,246,.4)}.focus\:ring-emerald-500\/40:focus{--tw-ring-color:rgba(16,185,129,.4)}.focus\:ring-purple-500\/40:focus{--tw-ring-color:rgba(168,85,247,.4)}.focus\:ring-rose-500\/40:focus{--tw-ring-color:rgba(244,63,94,.4)}.focus-visible\:ring-4:focus-visible{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus-visible\:ring-blue-500:focus-visible{--tw-ring-opacity:1;--tw-ring-color:rgb(59 130 246/var(--tw-ring-opacity,1))}.dark\:block:is(.dark *){display:block}.dark\:hidden:is(.dark *){display:none}.dark\:divide-slate-800\/80:is(.dark *)>:not([hidden])~:not([hidden]){border-color:rgba(30,41,59,.8)}.dark\:border-amber-500\/25:is(.dark *){border-color:rgba(245,158,11,.25)}.dark\:border-emerald-500\/25:is(.dark *){border-color:rgba(16,185,129,.25)}.dark\:border-purple-500\/25:is(.dark *){border-color:rgba(168,85,247,.25)}.dark\:border-rose-500\/25:is(.dark *){border-color:rgba(244,63,94,.25)}.dark\:border-slate-600:is(.dark *){--tw-border-opacity:1;border-color:rgb(71 85 105/var(--tw-border-opacity,1))}.dark\:border-slate-700:is(.dark *){--tw-border-opacity:1;border-color:rgb(51 65 85/var(--tw-border-opacity,1))}.dark\:border-slate-700\/60:is(.dark *){border-color:rgba(51,65,85,.6)}.dark\:border-slate-800:is(.dark *){--tw-border-opacity:1;border-color:rgb(30 41 59/var(--tw-border-opacity,1))}.dark\:border-slate-800\/70:is(.dark *){border-color:rgba(30,41,59,.7)}.dark\:border-slate-800\/80:is(.dark *){border-color:rgba(30,41,59,.8)}.dark\:bg-amber-500\/15:is(.dark *){background-color:rgba(245,158,11,.15)}.dark\:bg-emerald-500\/15:is(.dark *){background-color:rgba(16,185,129,.15)}.dark\:bg-purple-500\/15:is(.dark *){background-color:rgba(168,85,247,.15)}.dark\:bg-rose-500\/15:is(.dark *){background-color:rgba(244,63,94,.15)}.dark\:bg-slate-700:is(.dark *){--tw-bg-opacity:1;background-color:rgb(51 65 85/var(--tw-bg-opacity,1))}.dark\:bg-slate-800:is(.dark *){--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.dark\:bg-slate-800\/80:is(.dark *){background-color:rgba(30,41,59,.8)}.dark\:bg-slate-850:is(.dark *){--tw-bg-opacity:1;background-color:rgb(21 30 46/var(--tw-bg-opacity,1))}.dark\:bg-slate-900:is(.dark *){--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.dark\:bg-slate-900\/50:is(.dark *){background-color:rgba(15,23,42,.5)}.dark\:bg-slate-950:is(.dark *){--tw-bg-opacity:1;background-color:rgb(10 15 28/var(--tw-bg-opacity,1))}.dark\:bg-slate-950\/80:is(.dark *){background-color:rgba(10,15,28,.8)}.dark\:bg-white:is(.dark *){--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.dark\:text-amber-400:is(.dark *){--tw-text-opacity:1;color:rgb(251 191 36/var(--tw-text-opacity,1))}.dark\:text-blue-400:is(.dark *){--tw-text-opacity:1;color:rgb(96 165 250/var(--tw-text-opacity,1))}.dark\:text-emerald-400:is(.dark *){--tw-text-opacity:1;color:rgb(52 211 153/var(--tw-text-opacity,1))}.dark\:text-purple-400:is(.dark *){--tw-text-opacity:1;color:rgb(192 132 252/var(--tw-text-opacity,1))}.dark\:text-red-400:is(.dark *){--tw-text-opacity:1;color:rgb(248 113 113/var(--tw-text-opacity,1))}.dark\:text-rose-400:is(.dark *){--tw-text-opacity:1;color:rgb(251 113 133/var(--tw-text-opacity,1))}.dark\:text-slate-100:is(.dark *){--tw-text-opacity:1;color:rgb(241 245 249/var(--tw-text-opacity,1))}.dark\:text-slate-200:is(.dark *){--tw-text-opacity:1;color:rgb(226 232 240/var(--tw-text-opacity,1))}.dark\:text-slate-300:is(.dark *){--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.dark\:text-slate-400:is(.dark *){--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.dark\:text-slate-500:is(.dark *){--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.dark\:text-slate-900:is(.dark *){--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.dark\:text-white:is(.dark *){--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.dark\:hover\:bg-rose-500\/10:hover:is(.dark *){background-color:rgba(244,63,94,.1)}.dark\:hover\:bg-slate-200:hover:is(.dark *){--tw-bg-opacity:1;background-color:rgb(226 232 240/var(--tw-bg-opacity,1))}.dark\:hover\:bg-slate-700:hover:is(.dark *){--tw-bg-opacity:1;background-color:rgb(51 65 85/var(--tw-bg-opacity,1))}.dark\:hover\:bg-slate-800:hover:is(.dark *){--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.dark\:hover\:bg-slate-800\/30:hover:is(.dark *){background-color:rgba(30,41,59,.3)}.dark\:hover\:text-rose-400:hover:is(.dark *){--tw-text-opacity:1;color:rgb(251 113 133/var(--tw-text-opacity,1))}.dark\:hover\:text-slate-200:hover:is(.dark *){--tw-text-opacity:1;color:rgb(226 232 240/var(--tw-text-opacity,1))}.dark\:hover\:text-white:hover:is(.dark *){--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}@media (min-width:640px){.sm\:inline{display:inline}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:self-center{align-self:center}.sm\:p-4{padding:1rem}.sm\:p-5{padding:1.25rem}.sm\:px-3{padding-left:.75rem;padding-right:.75rem}.sm\:px-5{padding-left:1.25rem;padding-right:1.25rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-8{padding-top:2rem;padding-bottom:2rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-\[11px\]{font-size:11px}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}}@media (min-width:768px){.md\:inline{display:inline}.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}}@media (min-width:1024px){.lg\:inline-flex{display:inline-flex}.lg\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.lg\:px-8{padding-left:2rem;padding-right:2rem}}</style>
+    <style>
+        body {
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+        .overall-gradient {
+            background-image: linear-gradient(to right, #10b981, #f59e0b, #f43f5e, #a855f7);
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(148, 163, 184, 0.3);
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(148, 163, 184, 0.5);
+        }
+        .custom-checkbox:checked {
+            background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e");
+            background-size: 100% 100%;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-screen antialiased selection:bg-blue-500 selection:text-white">
+
+    <!-- Top Sticky Navigation Bar -->
+    <header class="sticky top-0 z-30 backdrop-blur-md bg-white/80 dark:bg-slate-950/80 border-b border-slate-200 dark:border-slate-800/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-3 min-w-0">
+                <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500 via-amber-500 to-purple-500 flex items-center justify-center shadow-sm shrink-0">
+                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"/>
+                    </svg>
+                </div>
+                <div class="truncate">
+                    <h1 class="text-base sm:text-lg font-bold tracking-tight truncate">SQL Zero to Hero Roadmap</h1>
+                    <p class="text-xs text-slate-500 dark:text-slate-400 truncate">30-Hour Course Tracker &bull; 41 Chapters &bull; Data with Baraa</p>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-2 shrink-0">
+                <a href="https://www.youtube.com/watch?v=SSKVgrwhzus" target="_blank" rel="noopener noreferrer"
+                   class="hidden lg:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-red-500/10 text-red-600 dark:text-red-400 hover:bg-red-500/20 border border-red-500/20 transition">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                    </svg>
+                    Watch Full Course
+                </a>
+
+                <!-- Dark/Light Mode Toggle -->
+                <button id="themeToggle" aria-label="Toggle theme"
+                        class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800/80 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition border border-slate-200 dark:border-slate-700/60">
+                    <svg class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
+                    </svg>
+                    <svg class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/>
+                    </svg>
+                </button>
+
+                <!-- Backup: export / import -->
+                <button id="exportBtn" title="Download a backup of your progress and notes" aria-label="Export backup"
+                        class="inline-flex items-center gap-1.5 px-2 sm:px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800/80 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700/60 transition">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16"/></svg>
+                    <span class="hidden md:inline">Export</span>
+                </button>
+                <button id="importBtn" title="Restore a backup file" aria-label="Import backup"
+                        class="inline-flex items-center gap-1.5 px-2 sm:px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800/80 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700/60 transition">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 16V4m0 0L8 8m4-4l4 4M4 20h16"/></svg>
+                    <span class="hidden md:inline">Import</span>
+                </button>
+                <input type="file" id="importFile" accept=".json,application/json" class="hidden">
+
+                <!-- Reset Progress Button -->
+                <button id="openResetModal" aria-label="Reset progress"
+                        class="inline-flex items-center gap-1.5 px-2 sm:px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800/80 text-slate-700 dark:text-slate-300 hover:bg-rose-50 hover:text-rose-600 dark:hover:bg-rose-500/10 dark:hover:text-rose-400 border border-slate-200 dark:border-slate-700/60 transition">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                    </svg>
+                    <span class="hidden sm:inline">Reset</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-6">
+
+        <!-- Dashboard Overview / Progress Cards -->
+        <section class="space-y-4">
+            <!-- Overall Progress Card -->
+            <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+                    <div>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Overall Course Progress</span>
+                        <div class="flex items-baseline gap-2.5 mt-1">
+                            <span id="overallPercent" class="text-3xl sm:text-4xl font-extrabold tracking-tight">0%</span>
+                            <span id="overallCount" class="text-sm text-slate-500 dark:text-slate-400">0 / 41 chapters</span>
+                        </div>
+                    </div>
+                    <!-- Continue: first unfinished chapter -->
+                    <a id="continueBtn" href="#" target="_blank" rel="noopener noreferrer"
+                       class="self-start sm:self-center max-w-full inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-slate-900 text-white hover:bg-slate-700 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200 transition shadow-sm">
+                        <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                        <span id="continueLabel" class="truncate">Start the course</span>
+                    </a>
+                    <span id="courseDone" class="hidden self-start sm:self-center text-xs font-bold px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 border border-emerald-500/20">Course complete</span>
+                </div>
+                <div class="w-full h-3 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                    <div id="overallBar" class="h-full overall-gradient rounded-full transition-all duration-500" style="width: 0%"></div>
+                </div>
+                <p id="overallTime" class="mt-2.5 text-xs text-slate-500 dark:text-slate-400"></p>
+            </div>
+
+            <!-- 4 Per-Phase Progress Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <!-- Phase 1 -->
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-emerald-500/20 dark:border-emerald-500/25 shadow-sm flex flex-col justify-between">
+                    <div class="flex items-center justify-between mb-1.5">
+                        <span class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-600 dark:text-emerald-400">🟢 Beginner</span>
+                        <span id="phase1Pct" class="text-xs font-bold text-emerald-600 dark:text-emerald-400">0%</span>
+                    </div>
+                    <div class="w-full h-2 bg-emerald-500/10 dark:bg-emerald-500/15 rounded-full overflow-hidden my-2">
+                        <div id="phase1Bar" class="h-full bg-emerald-500 rounded-full transition-all duration-500" style="width: 0%"></div>
+                    </div>
+                    <span id="phase1Count" class="text-[11px] text-slate-500 dark:text-slate-400">0 / 6 items</span>
+                </div>
+
+                <!-- Phase 2 -->
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-amber-500/20 dark:border-amber-500/25 shadow-sm flex flex-col justify-between">
+                    <div class="flex items-center justify-between mb-1.5">
+                        <span class="inline-flex items-center gap-1.5 text-xs font-bold text-amber-600 dark:text-amber-400">🟡 Intermediate</span>
+                        <span id="phase2Pct" class="text-xs font-bold text-amber-600 dark:text-amber-400">0%</span>
+                    </div>
+                    <div class="w-full h-2 bg-amber-500/10 dark:bg-amber-500/15 rounded-full overflow-hidden my-2">
+                        <div id="phase2Bar" class="h-full bg-amber-500 rounded-full transition-all duration-500" style="width: 0%"></div>
+                    </div>
+                    <span id="phase2Count" class="text-[11px] text-slate-500 dark:text-slate-400">0 / 15 items</span>
+                </div>
+
+                <!-- Phase 3 -->
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-rose-500/20 dark:border-rose-500/25 shadow-sm flex flex-col justify-between">
+                    <div class="flex items-center justify-between mb-1.5">
+                        <span class="inline-flex items-center gap-1.5 text-xs font-bold text-rose-600 dark:text-rose-400">🔴 Advanced</span>
+                        <span id="phase3Pct" class="text-xs font-bold text-rose-600 dark:text-rose-400">0%</span>
+                    </div>
+                    <div class="w-full h-2 bg-rose-500/10 dark:bg-rose-500/15 rounded-full overflow-hidden my-2">
+                        <div id="phase3Bar" class="h-full bg-rose-500 rounded-full transition-all duration-500" style="width: 0%"></div>
+                    </div>
+                    <span id="phase3Count" class="text-[11px] text-slate-500 dark:text-slate-400">0 / 13 items</span>
+                </div>
+
+                <!-- Phase 4 -->
+                <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-purple-500/20 dark:border-purple-500/25 shadow-sm flex flex-col justify-between">
+                    <div class="flex items-center justify-between mb-1.5">
+                        <span class="inline-flex items-center gap-1.5 text-xs font-bold text-purple-600 dark:text-purple-400">🧪 Projects</span>
+                        <span id="phase4Pct" class="text-xs font-bold text-purple-600 dark:text-purple-400">0%</span>
+                    </div>
+                    <div class="w-full h-2 bg-purple-500/10 dark:bg-purple-500/15 rounded-full overflow-hidden my-2">
+                        <div id="phase4Bar" class="h-full bg-purple-500 rounded-full transition-all duration-500" style="width: 0%"></div>
+                    </div>
+                    <span id="phase4Count" class="text-[11px] text-slate-500 dark:text-slate-400">0 / 7 items</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Search Bar, Filters & Quick Controls -->
+        <section class="bg-white dark:bg-slate-900 p-3.5 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm space-y-3">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+                <!-- Search Input -->
+                <div class="relative flex-1">
+                    <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"/>
+                    </svg>
+                    <input type="text" id="searchInput" placeholder="Search chapters and your notes (e.g. Window, CTE, Bronze)..." aria-label="Search chapters and notes"
+                           class="w-full pl-10 pr-9 py-2 rounded-xl text-sm bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-slate-100 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500/40 focus:border-blue-500 transition">
+                    <button id="clearSearchBtn" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 p-1 rounded-md text-slate-400 hover:text-slate-600 dark:hover:text-slate-200" aria-label="Clear search">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Status Filter Buttons -->
+                <div class="flex flex-wrap items-center gap-1.5" id="filterBar">
+                    <button data-filter="all" class="filter-btn active px-3.5 py-2 rounded-xl text-xs font-semibold transition">All</button>
+                    <button data-filter="incomplete" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold transition">Incomplete</button>
+                    <button data-filter="completed" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold transition">Completed</button>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-y-2 pt-2 border-t border-slate-100 dark:border-slate-800/80 text-xs">
+                <span id="visibleCountLabel" class="text-slate-500 dark:text-slate-400">Showing 41 chapters</span>
+                <div class="flex items-center gap-2">
+                    <div id="phaseControls" class="flex items-center gap-2">
+                    <button id="expandAllPhasesBtn" class="px-2.5 py-1 rounded-lg font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">Expand Phases</button>
+                    <button id="collapseAllPhasesBtn" class="px-2.5 py-1 rounded-lg font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">Collapse Phases</button>
+                    </div>
+                    <!-- List / Map switch -->
+                    <div role="group" aria-label="View" class="flex items-center gap-1 p-1 rounded-xl bg-slate-100 dark:bg-slate-950">
+                        <button type="button" data-view="list" class="view-btn">List</button>
+                        <button type="button" data-view="map" class="view-btn">Map</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Visual Course Roadmap Container -->
+        <section id="roadmapContainer" class="space-y-6 pb-12">
+            <!-- Dynamically rendered via JavaScript -->
+        </section>
+
+        <!-- Course Map -->
+        <section id="mapSection" aria-label="Course map" class="hidden pb-12">
+            <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm p-3 sm:p-5">
+                <div id="mapCanvas" class="relative"><!-- Drawn via JavaScript --></div>
+
+                <!-- Selected chapter -->
+                <div id="mapPanel" class="sticky bottom-3 z-20 mt-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-850 shadow-lg p-3 sm:p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div class="min-w-0" aria-live="polite">
+                        <p id="mapPanelTitle" class="text-sm font-bold"></p>
+                        <p id="mapPanelMeta" class="text-xs text-slate-500 dark:text-slate-400 mt-0.5"></p>
+                    </div>
+                    <div class="flex items-center gap-2 shrink-0 text-xs font-semibold">
+                        <a id="mapWatch" href="#" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-lg bg-red-500/10 text-red-600 dark:text-red-400 hover:bg-red-500/20 border border-red-500/15 transition">Watch</a>
+                        <button type="button" id="mapToggle" class="px-3 py-2 rounded-lg bg-slate-900 text-white hover:bg-slate-700 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200 transition"></button>
+                        <button type="button" id="mapNotes" class="px-3 py-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">Notes</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Empty State -->
+        <div id="emptyState" class="hidden text-center py-16 bg-white dark:bg-slate-900 rounded-2xl border border-dashed border-slate-300 dark:border-slate-700">
+            <svg class="w-12 h-12 mx-auto text-slate-400 mb-3" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"/>
+            </svg>
+            <h3 class="text-sm font-semibold text-slate-700 dark:text-slate-200">No chapters match your search or filter</h3>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Try clearing the search bar or switching to "All".</p>
+        </div>
+
+    </main>
+
+    <!-- Reset Confirmation Modal -->
+    <div id="resetModal" role="dialog" aria-modal="true" aria-labelledby="resetTitle" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm">
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-sm w-full p-6 shadow-2xl">
+            <div class="w-12 h-12 rounded-full bg-rose-500/10 text-rose-500 flex items-center justify-center mb-4">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+                </svg>
+            </div>
+            <h2 id="resetTitle" class="text-lg font-bold mb-1">Reset All Progress?</h2>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mb-6">
+                This clears every completed chapter and all your notes in this browser. It cannot be undone, so export a backup first if you may want them back.
+            </p>
+            <div class="flex items-center justify-end gap-2">
+                <button id="cancelResetBtn" class="px-4 py-2 rounded-xl text-sm font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">
+                    Cancel
+                </button>
+                <button id="confirmResetBtn" class="px-4 py-2 rounded-xl text-sm font-semibold bg-rose-600 text-white hover:bg-rose-700 transition shadow-sm">
+                    Yes, Reset Everything
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Short status messages -->
+    <div id="toast" role="status" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 max-w-[90vw] px-4 py-2.5 rounded-xl text-sm font-medium bg-slate-900 text-white dark:bg-white dark:text-slate-900 shadow-2xl opacity-0 pointer-events-none transition-opacity duration-300"></div>
+
+    <script>
+        // ==========================================
+        // 1. EXACT 41-ITEM CHAPTER DATA
+        // ==========================================
+        const YOUTUBE_BASE_URL = 'https://www.youtube.com/watch?v=SSKVgrwhzus';
+
+        const COURSE_DATA = [
+            {
+                id: 'phase1',
+                emoji: '🟢',
+                title: 'Beginner Level',
+                subtitle: 'Core foundations, environment setup, querying, DDL & DML',
+                color: 'emerald',
+                items: [
+                    { id: 'c01', title: 'Intro', timestamp: '0:00', seconds: 0 },
+                    { id: 'c02', title: 'Introduction to SQL', timestamp: '0:07:38', seconds: 458 },
+                    { id: 'c03', title: 'Setup Your Environment', timestamp: '0:22:33', seconds: 1353 },
+                    { id: 'c04', title: 'Query Data (SELECT)', timestamp: '0:34:01', seconds: 2041 },
+                    { id: 'c05', title: 'DDL Commands', timestamp: '1:32:31', seconds: 5551 },
+                    { id: 'c06', title: 'DML Commands', timestamp: '1:43:44', seconds: 6224 }
+                ]
+            },
+            {
+                id: 'phase2',
+                emoji: '🟡',
+                title: 'Intermediate Level',
+                subtitle: 'Filtering, joins, set operators, functions & window analytics',
+                color: 'amber',
+                items: [
+                    { id: 'c07', title: 'Filtering Data', timestamp: '2:08:03', seconds: 7683 },
+                    { id: 'c08', title: 'SQL Joins (Basics)', timestamp: '2:47:57', seconds: 10077 },
+                    { id: 'c09', title: 'SQL Joins (Advanced)', timestamp: '3:27:29', seconds: 12449 },
+                    { id: 'c10', title: 'Set Operators', timestamp: '4:02:09', seconds: 14529 },
+                    { id: 'c11', title: 'SQL Functions', timestamp: '4:47:41', seconds: 17261 },
+                    { id: 'c12', title: 'String Functions', timestamp: '4:52:58', seconds: 17578 },
+                    { id: 'c13', title: 'Numeric Functions', timestamp: '5:18:44', seconds: 19124 },
+                    { id: 'c14', title: 'Date and Time Functions', timestamp: '5:22:48', seconds: 19368 },
+                    { id: 'c15', title: 'NULL Functions', timestamp: '6:59:06', seconds: 25146 },
+                    { id: 'c16', title: 'Case Statement', timestamp: '8:07:50', seconds: 29270 },
+                    { id: 'c17', title: 'Aggregate Functions', timestamp: '8:43:36', seconds: 31416 },
+                    { id: 'c18', title: 'Window Functions Basics', timestamp: '8:50:11', seconds: 31811 },
+                    { id: 'c19', title: 'Window Aggregate', timestamp: '9:47:00', seconds: 35220 },
+                    { id: 'c20', title: 'Window Ranking', timestamp: '10:53:09', seconds: 39189 },
+                    { id: 'c21', title: 'Window Value', timestamp: '11:56:05', seconds: 42965 }
+                ]
+            },
+            {
+                id: 'phase3',
+                emoji: '🔴',
+                title: 'Advanced Level',
+                subtitle: 'CTEs, views, procedures, indexes, execution plans, tuning & AI',
+                color: 'rose',
+                items: [
+                    { id: 'c22', title: 'Advanced SQL Techniques', timestamp: '12:40:34', seconds: 45634 },
+                    { id: 'c23', title: 'Subqueries', timestamp: '12:58:04', seconds: 46684 },
+                    { id: 'c24', title: 'Common Table Expressions (CTE)', timestamp: '14:18:08', seconds: 51488 },
+                    { id: 'c25', title: 'Views', timestamp: '15:35:02', seconds: 56102 },
+                    { id: 'c26', title: 'CTAS and Temp Tables', timestamp: '16:36:40', seconds: 59800 },
+                    { id: 'c27', title: 'Compare Advanced Techniques', timestamp: '17:17:31', seconds: 62251 },
+                    { id: 'c28', title: 'Stored Procedures', timestamp: '17:27:04', seconds: 62824 },
+                    { id: 'c29', title: 'Triggers', timestamp: '18:12:58', seconds: 65578 },
+                    { id: 'c30', title: 'Indexes', timestamp: '18:23:42', seconds: 66222 },
+                    { id: 'c31', title: 'Execution Plan', timestamp: '20:20:31', seconds: 73231 },
+                    { id: 'c32', title: 'Partitions', timestamp: '21:11:03', seconds: 76263 },
+                    { id: 'c33', title: '30x Performance Tips', timestamp: '21:43:39', seconds: 78219 },
+                    { id: 'c34', title: 'AI and SQL', timestamp: '22:24:25', seconds: 80665 }
+                ]
+            },
+            {
+                id: 'phase4',
+                emoji: '🧪',
+                title: 'Projects',
+                subtitle: 'Medallion Data Warehouse (Bronze, Silver, Gold), EDA & Analytics',
+                color: 'purple',
+                items: [
+                    { id: 'c35', title: 'Project: SQL Data Warehouse', timestamp: '23:21:04', seconds: 84064 },
+                    { id: 'c36', title: 'Project DWH | Bronze', timestamp: '24:32:54', seconds: 88374 },
+                    { id: 'c37', title: 'Project DWH | Silver', timestamp: '25:10:09', seconds: 90609 },
+                    { id: 'c38', title: 'Project DWH | Gold', timestamp: '26:47:46', seconds: 96466 },
+                    { id: 'c39', title: 'Project: Exploratory Data Analysis (EDA)', timestamp: '27:41:51', seconds: 99711 },
+                    { id: 'c40', title: 'Project: Advanced Data Analytics', timestamp: '28:30:38', seconds: 102638 },
+                    { id: 'c41', title: 'Thank You', timestamp: '29:47:24', seconds: 107244 }
+                ]
+            }
+        ];
+
+        // Length of each chapter = start of the next chapter - its own start.
+        // The final "Thank You" chapter has no next chapter, so it counts as 0
+        // unless you set COURSE_END_SECONDS to the exact length of the video.
+        const COURSE_END_SECONDS = 107244;
+        const ALL_ITEMS = COURSE_DATA.flatMap(phase => phase.items);
+        ALL_ITEMS.forEach((item, i) => {
+            const end = i + 1 < ALL_ITEMS.length ? ALL_ITEMS[i + 1].seconds : COURSE_END_SECONDS;
+            item.duration = Math.max(0, end - item.seconds);
+        });
+
+        function formatDuration(seconds) {
+            const minutes = Math.round(seconds / 60);
+            const h = Math.floor(minutes / 60);
+            const m = minutes % 60;
+            if (h === 0) return `${m} min`;
+            return m === 0 ? `${h} h` : `${h} h ${String(m).padStart(2, '0')}`;
+        }
+
+        // Progress of a list of chapters, weighted by video time
+        function getProgress(items) {
+            const done = items.filter(item => completedItems[item.id]);
+            const sum = list => list.reduce((total, item) => total + item.duration, 0);
+            const totalTime = sum(items);
+            const doneTime = sum(done);
+            let pct = totalTime ? Math.round((doneTime / totalTime) * 100) : 0;
+            if (done.length < items.length) pct = Math.min(pct, 99); // 100% only when every box is ticked
+            return { total: items.length, done: done.length, totalTime, doneTime, pct };
+        }
+
+        const COLOR_MAP = {
+            emerald: {
+                badge: 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 border-emerald-500/20',
+                dot: 'bg-emerald-500',
+                hex: '#10b981',
+                mapTodo: 'bg-white dark:bg-slate-900 border-emerald-500/60 text-emerald-700 dark:text-emerald-400',
+                mapFlag: 'border-emerald-500/50 text-emerald-700 dark:text-emerald-400',
+                mapDone: 'bg-emerald-500 border-emerald-500 text-white',
+                checkbox: 'checked:bg-emerald-500 checked:border-emerald-500 focus:ring-emerald-500/40',
+                headerHover: 'hover:bg-emerald-500/5'
+            },
+            amber: {
+                badge: 'bg-amber-500/10 text-amber-700 dark:text-amber-400 border-amber-500/20',
+                dot: 'bg-amber-500',
+                hex: '#f59e0b',
+                mapTodo: 'bg-white dark:bg-slate-900 border-amber-500/60 text-amber-700 dark:text-amber-400',
+                mapFlag: 'border-amber-500/50 text-amber-700 dark:text-amber-400',
+                mapDone: 'bg-amber-500 border-amber-500 text-white',
+                checkbox: 'checked:bg-amber-500 checked:border-amber-500 focus:ring-amber-500/40',
+                headerHover: 'hover:bg-amber-500/5'
+            },
+            rose: {
+                badge: 'bg-rose-500/10 text-rose-700 dark:text-rose-400 border-rose-500/20',
+                dot: 'bg-rose-500',
+                hex: '#f43f5e',
+                mapTodo: 'bg-white dark:bg-slate-900 border-rose-500/60 text-rose-700 dark:text-rose-400',
+                mapFlag: 'border-rose-500/50 text-rose-700 dark:text-rose-400',
+                mapDone: 'bg-rose-500 border-rose-500 text-white',
+                checkbox: 'checked:bg-rose-500 checked:border-rose-500 focus:ring-rose-500/40',
+                headerHover: 'hover:bg-rose-500/5'
+            },
+            purple: {
+                badge: 'bg-purple-500/10 text-purple-700 dark:text-purple-400 border-purple-500/20',
+                dot: 'bg-purple-500',
+                hex: '#a855f7',
+                mapTodo: 'bg-white dark:bg-slate-900 border-purple-500/60 text-purple-700 dark:text-purple-400',
+                mapFlag: 'border-purple-500/50 text-purple-700 dark:text-purple-400',
+                mapDone: 'bg-purple-500 border-purple-500 text-white',
+                checkbox: 'checked:bg-purple-500 checked:border-purple-500 focus:ring-purple-500/40',
+                headerHover: 'hover:bg-purple-500/5'
+            }
+        };
+
+        // ==========================================
+        // 2. STATE MANAGEMENT (localStorage)
+        // ==========================================
+        const STORAGE_KEY_PROGRESS = 'sql_roadmap_v2_progress';
+        const STORAGE_KEY_NOTES = 'sql_roadmap_v2_notes';
+        const STORAGE_KEY_VIEW = 'sql_roadmap_view_v1';
+        const STORAGE_KEY_THEME = 'sql_roadmap_theme_v1';
+
+        // Keep only known chapters and valid values, so a damaged save or a
+        // wrong backup file can never break the page.
+        function cleanProgress(raw) {
+            const clean = {};
+            if (raw && typeof raw === 'object') {
+                ALL_ITEMS.forEach(({ id }) => { if (raw[id] === true) clean[id] = true; });
+            }
+            return clean;
+        }
+
+        function cleanNotes(raw) {
+            const clean = {};
+            if (raw && typeof raw === 'object') {
+                ALL_ITEMS.forEach(({ id }) => { if (typeof raw[id] === 'string' && raw[id]) clean[id] = raw[id]; });
+            }
+            return clean;
+        }
+
+        function readStorage(key) {
+            let text = null;
+            try {
+                text = localStorage.getItem(key);
+                return JSON.parse(text || '{}');
+            } catch (e) {
+                // Keep a copy of unreadable data instead of overwriting it
+                try { if (text) localStorage.setItem(`${key}_damaged`, text); } catch (e2) { /* storage unavailable */ }
+                return {};
+            }
+        }
+
+        let completedItems = cleanProgress(readStorage(STORAGE_KEY_PROGRESS));
+        let itemNotes = cleanNotes(readStorage(STORAGE_KEY_NOTES));
+        let collapsedPhases = new Set(); // All phases expanded by default
+        let expandedNotes = new Set();
+        let activeFilter = 'all';
+        let searchQuery = '';
+        let activeView = 'list'; // 'list' or 'map'
+        let selectedId = null;   // chapter picked on the map (null = next one to watch)
+
+        // Returns false when the browser refuses to save (private mode, storage full)
+        function saveState() {
+            try {
+                localStorage.setItem(STORAGE_KEY_PROGRESS, JSON.stringify(completedItems));
+                localStorage.setItem(STORAGE_KEY_NOTES, JSON.stringify(itemNotes));
+                return true;
+            } catch (e) {
+                showToast('Your browser could not save this change. Export a backup to keep it.');
+                return false;
+            }
+        }
+
+        let toastTimer;
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            toast.textContent = message;
+            toast.classList.remove('opacity-0');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.add('opacity-0'), 4000);
+        }
+
+        // ==========================================
+        // 3. THEME TOGGLE
+        // ==========================================
+        const htmlEl = document.documentElement;
+        document.getElementById('themeToggle').addEventListener('click', () => {
+            htmlEl.classList.toggle('dark');
+            try {
+                localStorage.setItem(STORAGE_KEY_THEME, htmlEl.classList.contains('dark') ? 'dark' : 'light');
+            } catch (e) { /* theme is just not remembered */ }
+        });
+
+        // ==========================================
+        // 4. PROGRESS DASHBOARD
+        // ==========================================
+        function updateProgressDashboard() {
+            COURSE_DATA.forEach((phase, index) => {
+                const p = getProgress(phase.items);
+                const pNum = index + 1;
+                document.getElementById(`phase${pNum}Pct`).textContent = `${p.pct}%`;
+                document.getElementById(`phase${pNum}Bar`).style.width = `${p.pct}%`;
+                document.getElementById(`phase${pNum}Count`).textContent =
+                    `${p.done} / ${p.total} chapters \u2022 ${formatDuration(p.doneTime)} of ${formatDuration(p.totalTime)}`;
+            });
+
+            const all = getProgress(ALL_ITEMS);
+            document.getElementById('overallPercent').textContent = `${all.pct}%`;
+            document.getElementById('overallBar').style.width = `${all.pct}%`;
+            document.getElementById('overallCount').textContent = `${all.done} / ${all.total} chapters`;
+            document.getElementById('overallTime').textContent =
+                `${formatDuration(all.doneTime)} done \u2022 ${formatDuration(all.totalTime - all.doneTime)} left \u2022 percentages are based on video time`;
+
+            const next = ALL_ITEMS.find(item => !completedItems[item.id]);
+            const continueBtn = document.getElementById('continueBtn');
+            continueBtn.classList.toggle('hidden', !next);
+            continueBtn.classList.toggle('inline-flex', !!next);
+            document.getElementById('courseDone').classList.toggle('hidden', !!next);
+            if (next) {
+                continueBtn.href = `${YOUTUBE_BASE_URL}&t=${next.seconds}s`;
+                document.getElementById('continueLabel').textContent = all.done ? `Continue: ${next.title}` : 'Start the course';
+            }
+        }
+
+        function updateFilterButtons() {
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                const isActive = btn.dataset.filter === activeFilter;
+                if (isActive) {
+                    btn.className = 'filter-btn active px-3.5 py-2 rounded-xl text-xs font-semibold transition bg-slate-900 text-white dark:bg-white dark:text-slate-900 shadow-sm';
+                } else {
+                    btn.className = 'filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold transition text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800';
+                }
+            });
+        }
+
+        // ==========================================
+        // 5. RENDER ROADMAP
+        // ==========================================
+        // Same rule for the list and the map
+        function matchesFilters(item) {
+            const query = searchQuery.trim().toLowerCase();
+            const done = !!completedItems[item.id];
+            if (activeFilter === 'completed' && !done) return false;
+            if (activeFilter === 'incomplete' && done) return false;
+            return !query
+                || item.title.toLowerCase().includes(query)
+                || (itemNotes[item.id] || '').toLowerCase().includes(query);
+        }
+
+        function renderRoadmap() {
+            const container = document.getElementById('roadmapContainer');
+            const emptyState = document.getElementById('emptyState');
+            const countLabel = document.getElementById('visibleCountLabel');
+
+            // Remember the focused control: the list is rebuilt below
+            const focused = document.activeElement;
+            const focusKey = container.contains(focused) ? focused.dataset.focusKey : null;
+            const boxes = () => [...container.querySelectorAll('input[type="checkbox"]')];
+            const focusIndex = boxes().indexOf(focused);
+            container.innerHTML = '';
+
+            const normalizedQuery = searchQuery.trim().toLowerCase();
+            let totalVisible = 0;
+
+            COURSE_DATA.forEach(phase => {
+                const visibleItems = phase.items.filter(matchesFilters);
+
+                if (visibleItems.length === 0) return;
+                totalVisible += visibleItems.length;
+
+                const theme = COLOR_MAP[phase.color];
+                const phaseProgress = getProgress(phase.items);
+                const isCollapsed = collapsedPhases.has(phase.id) && !normalizedQuery;
+
+                const phaseCard = document.createElement('div');
+                phaseCard.className = 'bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden';
+
+                // Collapsible Phase Header
+                const phaseHeader = document.createElement('button');
+                phaseHeader.type = 'button';
+                phaseHeader.dataset.focusKey = `phase-${phase.id}`;
+                phaseHeader.setAttribute('aria-expanded', String(!isCollapsed));
+                phaseHeader.className = `w-full px-5 py-4 flex items-center justify-between gap-4 text-left transition ${theme.headerHover}`;
+                phaseHeader.innerHTML = `
+                    <div class="min-w-0 flex-1">
+                        <div class="flex flex-wrap items-center gap-2.5">
+                            <span class="text-base">${phase.emoji}</span>
+                            <h2 class="text-base sm:text-lg font-bold tracking-tight">${phase.title}</h2>
+                            <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full border ${theme.badge}">${phaseProgress.done}/${phaseProgress.total} (${phaseProgress.pct}%)</span>
+                        </div>
+                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">${phase.subtitle}</p>
+                    </div>
+                    <svg class="w-5 h-5 text-slate-400 transform transition-transform duration-200 shrink-0 ${isCollapsed ? '-rotate-90' : ''}" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                    </svg>
+                `;
+                phaseHeader.addEventListener('click', () => {
+                    if (collapsedPhases.has(phase.id)) {
+                        collapsedPhases.delete(phase.id);
+                    } else {
+                        collapsedPhases.add(phase.id);
+                    }
+                    renderRoadmap();
+                });
+                phaseCard.appendChild(phaseHeader);
+
+                // Phase Items List
+                if (!isCollapsed) {
+                    const list = document.createElement('div');
+                    list.className = 'divide-y divide-slate-100 dark:divide-slate-800/80 border-t border-slate-100 dark:border-slate-800/80';
+
+                    visibleItems.forEach(item => {
+                        const checked = !!completedItems[item.id];
+                        const note = itemNotes[item.id] || '';
+                        const hasNote = note.trim().length > 0;
+                        const foundInNote = !!normalizedQuery && note.toLowerCase().includes(normalizedQuery);
+                        const noteOpen = expandedNotes.has(item.id);
+
+                        const row = document.createElement('div');
+                        row.className = `px-4 sm:px-5 py-3.5 transition ${checked ? 'bg-slate-50/50 dark:bg-slate-900/50' : 'hover:bg-slate-50/80 dark:hover:bg-slate-800/30'}`;
+
+                        row.innerHTML = `
+                            <div class="flex items-center justify-between gap-3">
+                                <label class="flex items-center gap-3 flex-1 min-w-0 cursor-pointer">
+                                    <input type="checkbox" ${checked ? 'checked' : ''}
+                                        data-item-id="${item.id}" data-focus-key="check-${item.id}"
+                                        class="custom-checkbox w-5 h-5 rounded-md border-2 border-slate-300 dark:border-slate-600 bg-transparent appearance-none cursor-pointer transition focus:outline-none focus:ring-2 ${theme.checkbox} shrink-0">
+                                    <span class="text-sm font-medium truncate ${checked ? 'line-through text-slate-400 dark:text-slate-500' : 'text-slate-800 dark:text-slate-100'}">${item.title}</span>
+                                    ${foundInNote ? '<span class="shrink-0 text-[11px] font-medium px-2 py-0.5 rounded-full bg-blue-500/10 text-blue-600 dark:text-blue-400">in your note</span>' : ''}
+                                </label>
+
+                                <div class="flex items-center gap-2 shrink-0">
+                                    ${item.duration ? `<span class="hidden sm:inline text-[11px] text-slate-500 dark:text-slate-400 tabular-nums" title="Chapter length">${formatDuration(item.duration)}</span>` : ''}
+
+                                    <!-- Clickable YouTube Timestamp Badge -->
+                                    <a href="${YOUTUBE_BASE_URL}&t=${item.seconds}s" target="_blank" rel="noopener noreferrer"
+                                       class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-red-500/10 text-red-600 dark:text-red-400 hover:bg-red-500/20 border border-red-500/15 transition"
+                                       title="Jump to ${item.timestamp} on YouTube">
+                                        <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                        ${item.timestamp}
+                                    </a>
+
+                                    <!-- Notes Toggle Button -->
+                                    <button type="button" data-note-toggle="${item.id}" data-focus-key="note-${item.id}" aria-expanded="${noteOpen}" aria-label="Notes for ${item.title}"
+                                        class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-medium border transition ${
+                                            hasNote || noteOpen
+                                                ? 'bg-blue-500/10 text-blue-600 dark:text-blue-400 border-blue-500/20 hover:bg-blue-500/20'
+                                                : 'bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 border-transparent hover:text-slate-700 dark:hover:text-slate-200'
+                                        }"
+                                        title="Toggle notes for this chapter">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/>
+                                        </svg>
+                                        <span data-note-label class="hidden sm:inline">${hasNote ? 'Note' : 'Add note'}</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Expandable Per-Item Notes -->
+                            <div class="${noteOpen ? 'mt-3 pt-3 border-t border-slate-100 dark:border-slate-800/70' : 'hidden'}" data-note-box="${item.id}">
+                                <div class="flex items-center justify-between mb-1.5">
+                                    <span class="text-[11px] font-medium text-slate-500 dark:text-slate-400">Personal notes for "${item.title}"</span>
+                                    <span id="status-${item.id}" class="text-[11px] text-emerald-600 dark:text-emerald-400 opacity-0 transition-opacity duration-300">Saved</span>
+                                </div>
+                                <textarea rows="3" data-note-input="${item.id}" aria-label="Personal notes for ${item.title}"
+                                    placeholder="Write key SQL syntax, queries, or reminders..."
+                                    class="w-full rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 p-2.5 text-xs sm:text-sm text-slate-800 dark:text-slate-200 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500/40 focus:border-blue-500 transition resize-y"></textarea>
+                            </div>
+                        `;
+
+                        // Checkbox listener
+                        row.querySelector(`[data-item-id="${item.id}"]`).addEventListener('change', (e) => {
+                            if (e.target.checked) {
+                                completedItems[item.id] = true;
+                            } else {
+                                delete completedItems[item.id];
+                            }
+                            saveState();
+                            updateProgressDashboard();
+                            renderRoadmap();
+                        });
+
+                        // Note toggle listener
+                        row.querySelector(`[data-note-toggle="${item.id}"]`).addEventListener('click', () => {
+                            if (expandedNotes.has(item.id)) {
+                                expandedNotes.delete(item.id);
+                            } else {
+                                expandedNotes.add(item.id);
+                            }
+                            renderRoadmap();
+                        });
+
+                        // Note input auto-save listener
+                        const textarea = row.querySelector(`[data-note-input="${item.id}"]`);
+                        const statusEl = row.querySelector(`#status-${item.id}`);
+                        const noteLabel = row.querySelector('[data-note-label]');
+                        textarea.value = note; // set as plain text, never as HTML
+                        let saveTimer;
+                        textarea.addEventListener('input', (e) => {
+                            if (e.target.value) {
+                                itemNotes[item.id] = e.target.value;
+                            } else {
+                                delete itemNotes[item.id];
+                            }
+                            noteLabel.textContent = e.target.value.trim() ? 'Note' : 'Add note';
+                            if (!saveState()) return;
+                            statusEl.classList.remove('opacity-0');
+                            clearTimeout(saveTimer);
+                            saveTimer = setTimeout(() => {
+                                statusEl.classList.add('opacity-0');
+                            }, 1200);
+                        });
+
+                        list.appendChild(row);
+                    });
+
+                    phaseCard.appendChild(list);
+                }
+
+                container.appendChild(phaseCard);
+            });
+
+            countLabel.textContent = `Showing ${totalVisible} ${totalVisible === 1 ? 'chapter' : 'chapters'}`;
+            emptyState.classList.toggle('hidden', totalVisible > 0 || activeView === 'map');
+            renderMap();
+
+            // Give the focus back; if that row was filtered out, use the next one
+            if (focusKey) {
+                const all = boxes();
+                const target = container.querySelector(`[data-focus-key="${focusKey}"]`)
+                    || all[Math.min(Math.max(focusIndex, 0), all.length - 1)];
+                if (target) target.focus({ preventScroll: true });
+            }
+        }
+
+        // ==========================================
+        // 5b. COURSE MAP
+        // ==========================================
+        const mapCanvas = document.getElementById('mapCanvas');
+        const MAP_ROW = 136;  // height of one row
+        const MAP_TOP = 58;   // centre of the first row
+        const phaseOf = item => COURSE_DATA.find(phase => phase.items.includes(item));
+
+        function renderMap() {
+            const width = mapCanvas.clientWidth;
+            if (activeView !== 'map' || !width) return;
+
+            const focused = document.activeElement;
+            const focusId = mapCanvas.contains(focused) ? focused.dataset.mapId : null;
+
+            // Chapters snake left to right, then right to left
+            const cols = Math.max(3, Math.min(7, Math.floor(width / 135)));
+            const cell = width / cols;
+            const pos = ALL_ITEMS.map((_, i) => {
+                const row = Math.floor(i / cols);
+                const col = row % 2 ? cols - 1 - (i % cols) : i % cols;
+                return { x: (col + 0.5) * cell, y: MAP_TOP + row * MAP_ROW, row };
+            });
+            const height = pos[pos.length - 1].y + 84;
+            const next = ALL_ITEMS.find(item => !completedItems[item.id]);
+            const selected = getSelected();
+
+            // Road: solid where both ends are completed, dashed otherwise
+            const road = ALL_ITEMS.slice(1).map((item, i) => {
+                const a = pos[i], b = pos[i + 1];
+                let d = `M${a.x} ${a.y}H${b.x}`;
+                if (a.row !== b.row) {
+                    const s = a.row % 2 ? -1 : 1;          // side of the turn
+                    const edge = a.x + s * (cell / 2 - 3), r = 16;
+                    d = `M${a.x} ${a.y}H${edge - s * r}Q${edge} ${a.y} ${edge} ${a.y + r}V${b.y - r}Q${edge} ${b.y} ${edge - s * r} ${b.y}H${b.x}`;
+                }
+                const done = completedItems[ALL_ITEMS[i].id] && completedItems[item.id];
+                return done
+                    ? `<path d="${d}" stroke="${COLOR_MAP[phaseOf(item).color].hex}" stroke-width="5"/>`
+                    : `<path d="${d}" stroke="#94a3b8" stroke-opacity="0.45" stroke-width="3" stroke-dasharray="2 8"/>`;
+            }).join('');
+
+            const stops = ALL_ITEMS.map((item, i) => {
+                const phase = phaseOf(item);
+                const theme = COLOR_MAP[phase.color];
+                const done = !!completedItems[item.id];
+                const isNext = item === next;
+                const ring = item === selected ? 'ring-4 ring-blue-500/50' : '';
+                const length = item.duration ? formatDuration(item.duration) : '';
+                const flag = item === phase.items[0]
+                    ? `<span class="absolute left-1/2 -translate-x-1/2 -top-7 whitespace-nowrap text-[10px] sm:text-[11px] font-bold px-2 py-0.5 rounded-full border bg-white dark:bg-slate-900 ${theme.mapFlag}">${phase.emoji} ${phase.title.replace(' Level', '')}</span>` : '';
+                return `
+                    <div class="absolute flex flex-col items-center text-center transition-opacity ${matchesFilters(item) ? '' : 'opacity-20'}"
+                         style="left:${pos[i].x - cell * 0.42}px;top:${pos[i].y - 22}px;width:${cell * 0.84}px">
+                        <div class="relative">
+                            ${flag}
+                            <button type="button" data-map-id="${item.id}" aria-pressed="${item === selected}"
+                                aria-label="Chapter ${i + 1}: ${item.title}${length ? ', ' + length : ''}, ${done ? 'completed' : isNext ? 'next to watch' : 'not completed'}"
+                                class="w-11 h-11 rounded-full border-2 text-sm font-bold flex items-center justify-center transition hover:scale-110 focus:outline-none focus-visible:ring-4 focus-visible:ring-blue-500 ${done ? theme.mapDone : theme.mapTodo} ${ring}">
+                                ${done ? '<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>' : i + 1}
+                            </button>
+                        </div>
+                        <span class="mt-1.5 text-[11px] leading-tight font-medium line-clamp-2 ${done ? 'text-slate-500 dark:text-slate-400' : 'text-slate-800 dark:text-slate-100'}">${item.title.replace('Project: ', '')}</span>
+                        ${isNext ? '<span class="text-[10px] font-bold text-blue-600 dark:text-blue-400">Next</span>'
+                                 : `<span class="text-[10px] text-slate-500 dark:text-slate-400">${length}</span>`}
+                    </div>`;
+            }).join('');
+
+            mapCanvas.style.height = `${height}px`;
+            mapCanvas.innerHTML = `<svg class="absolute inset-0" width="${width}" height="${height}" fill="none" stroke-linecap="round" aria-hidden="true">${road}</svg>${stops}`;
+            if (focusId) mapCanvas.querySelector(`[data-map-id="${focusId}"]`).focus({ preventScroll: true });
+
+            // Panel for the selected chapter
+            const done = !!completedItems[selected.id];
+            document.getElementById('mapPanelTitle').textContent = `${ALL_ITEMS.indexOf(selected) + 1}. ${selected.title}`;
+            document.getElementById('mapPanelMeta').textContent = [
+                phaseOf(selected).title,
+                selected.duration ? formatDuration(selected.duration) : '',
+                `starts at ${selected.timestamp}`,
+                (itemNotes[selected.id] || '').trim() ? 'has a note' : ''
+            ].filter(Boolean).join(' \u2022 ');
+            document.getElementById('mapWatch').href = `${YOUTUBE_BASE_URL}&t=${selected.seconds}s`;
+            document.getElementById('mapToggle').textContent = done ? 'Mark as not done' : 'Mark as done';
+        }
+
+        function getSelected() {
+            return ALL_ITEMS.find(item => item.id === selectedId)
+                || ALL_ITEMS.find(item => !completedItems[item.id])
+                || ALL_ITEMS[ALL_ITEMS.length - 1];
+        }
+
+        function setView(view) {
+            activeView = view === 'map' ? 'map' : 'list';
+            const isMap = activeView === 'map';
+            try { localStorage.setItem(STORAGE_KEY_VIEW, activeView); } catch (e) { /* view is just not remembered */ }
+            document.getElementById('mapSection').classList.toggle('hidden', !isMap);
+            document.getElementById('roadmapContainer').classList.toggle('hidden', isMap);
+            document.getElementById('phaseControls').classList.toggle('hidden', isMap);
+            document.getElementById('phaseControls').classList.toggle('flex', !isMap);
+            document.querySelectorAll('.view-btn').forEach(btn => {
+                const on = btn.dataset.view === activeView;
+                btn.setAttribute('aria-pressed', String(on));
+                btn.className = `view-btn px-3 py-1.5 rounded-lg font-semibold transition ${on
+                    ? 'bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm'
+                    : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'}`;
+            });
+            renderRoadmap();
+        }
+
+        // ==========================================
+        // 6. EVENT LISTENERS
+        // ==========================================
+        const searchInput = document.getElementById('searchInput');
+        const clearSearchBtn = document.getElementById('clearSearchBtn');
+
+        searchInput.addEventListener('input', (e) => {
+            searchQuery = e.target.value;
+            clearSearchBtn.classList.toggle('hidden', searchQuery.length === 0);
+            renderRoadmap();
+        });
+
+        clearSearchBtn.addEventListener('click', () => {
+            searchQuery = '';
+            searchInput.value = '';
+            clearSearchBtn.classList.add('hidden');
+            renderRoadmap();
+            searchInput.focus();
+        });
+
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                activeFilter = btn.dataset.filter;
+                updateFilterButtons();
+                renderRoadmap();
+            });
+        });
+
+        document.getElementById('expandAllPhasesBtn').addEventListener('click', () => {
+            collapsedPhases.clear();
+            renderRoadmap();
+        });
+
+        document.getElementById('collapseAllPhasesBtn').addEventListener('click', () => {
+            COURSE_DATA.forEach(p => collapsedPhases.add(p.id));
+            renderRoadmap();
+        });
+
+        // Course map
+        document.querySelectorAll('.view-btn').forEach(btn => {
+            btn.addEventListener('click', () => setView(btn.dataset.view));
+        });
+        mapCanvas.addEventListener('click', (e) => {
+            const stop = e.target.closest('[data-map-id]');
+            if (!stop) return;
+            selectedId = stop.dataset.mapId;
+            renderMap();
+        });
+        document.getElementById('mapToggle').addEventListener('click', () => {
+            const { id } = getSelected();
+            selectedId = id; // stay on this chapter after the change
+            if (completedItems[id]) {
+                delete completedItems[id];
+            } else {
+                completedItems[id] = true;
+            }
+            saveState();
+            updateProgressDashboard();
+            renderRoadmap();
+        });
+        // Notes are written in the list: go there with this chapter open
+        document.getElementById('mapNotes').addEventListener('click', () => {
+            const item = getSelected();
+            activeFilter = 'all';
+            searchQuery = searchInput.value = '';
+            clearSearchBtn.classList.add('hidden');
+            collapsedPhases.delete(phaseOf(item).id);
+            expandedNotes.add(item.id);
+            updateFilterButtons();
+            setView('list');
+            const input = document.querySelector(`[data-note-input="${item.id}"]`);
+            input.scrollIntoView({ block: 'center' });
+            input.focus({ preventScroll: true });
+        });
+        let mapWidth = 0;
+        new ResizeObserver(() => {
+            if (mapCanvas.clientWidth === mapWidth) return;
+            mapWidth = mapCanvas.clientWidth;
+            renderMap();
+        }).observe(mapCanvas);
+
+        // Reset Confirmation Modal
+        const resetModal = document.getElementById('resetModal');
+        const openResetBtn = document.getElementById('openResetModal');
+        const cancelResetBtn = document.getElementById('cancelResetBtn');
+        const confirmResetBtn = document.getElementById('confirmResetBtn');
+
+        function closeResetModal() {
+            resetModal.classList.add('hidden');
+            resetModal.classList.remove('flex');
+            openResetBtn.focus();
+        }
+
+        openResetBtn.addEventListener('click', () => {
+            resetModal.classList.remove('hidden');
+            resetModal.classList.add('flex');
+            cancelResetBtn.focus();
+        });
+        cancelResetBtn.addEventListener('click', closeResetModal);
+        confirmResetBtn.addEventListener('click', () => {
+            completedItems = {};
+            itemNotes = {};
+            expandedNotes.clear();
+            selectedId = null;
+            saveState();
+            updateProgressDashboard();
+            renderRoadmap();
+            closeResetModal();
+        });
+        resetModal.addEventListener('click', (e) => {
+            if (e.target === resetModal) closeResetModal();
+        });
+        resetModal.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeResetModal();
+            if (e.key === 'Tab') { // keep the focus on the two buttons
+                e.preventDefault();
+                (document.activeElement === cancelResetBtn ? confirmResetBtn : cancelResetBtn).focus();
+            }
+        });
+
+        // ==========================================
+        // 7. BACKUP (EXPORT / IMPORT)
+        // ==========================================
+        const BACKUP_APP_ID = 'sql-roadmap-tracker';
+        const importFile = document.getElementById('importFile');
+        const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
+        const describe = (progress, notes) =>
+            `${plural(Object.keys(progress).length, 'completed chapter')} and ${plural(Object.keys(notes).length, 'note')}`;
+
+        document.getElementById('exportBtn').addEventListener('click', () => {
+            const backup = {
+                app: BACKUP_APP_ID,
+                version: 1,
+                exportedAt: new Date().toISOString(),
+                progress: completedItems,
+                notes: itemNotes
+            };
+            const url = URL.createObjectURL(new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' }));
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = `sql-roadmap-backup-${backup.exportedAt.slice(0, 10)}.json`;
+            link.click();
+            setTimeout(() => URL.revokeObjectURL(url), 1000);
+            showToast(`Backup created: ${describe(completedItems, itemNotes)}.`);
+        });
+
+        document.getElementById('importBtn').addEventListener('click', () => importFile.click());
+
+        importFile.addEventListener('change', async () => {
+            const file = importFile.files[0];
+            importFile.value = ''; // lets you pick the same file again
+            if (!file) return;
+
+            let backup = null;
+            try { backup = JSON.parse(await file.text()); } catch (e) { /* handled below */ }
+            if (!backup || backup.app !== BACKUP_APP_ID) {
+                showToast('This file is not a backup from this tracker. Nothing was changed.');
+                return;
+            }
+
+            const progress = cleanProgress(backup.progress);
+            const notes = cleanNotes(backup.notes);
+            const hasData = Object.keys(completedItems).length + Object.keys(itemNotes).length > 0;
+            if (hasData && !confirm(`Replace your current data (${describe(completedItems, itemNotes)}) with this backup (${describe(progress, notes)})?`)) return;
+
+            completedItems = progress;
+            itemNotes = notes;
+            const saved = saveState();
+            updateProgressDashboard();
+            renderRoadmap();
+            if (saved) showToast(`Backup restored: ${describe(progress, notes)}.`);
+        });
+
+        // Initial Boot
+        updateFilterButtons();
+        updateProgressDashboard();
+        let savedView = 'list';
+        try { savedView = localStorage.getItem(STORAGE_KEY_VIEW); } catch (e) { /* storage unavailable */ }
+        setView(savedView); // also draws the list
+    </script>
+</body>
+</html>
